@@ -5,7 +5,7 @@ from aiogram import Bot, Dispatcher, types, F
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 from aiogram.filters import Command, CommandStart
 
-TOKEN = '8651143099:AAGTQG9TU8p8QGYX6XipSwWUZBVmg7R4_Dk'
+TOKEN = 'YOUR_TOKEN'
 
 dp = Dispatcher()
 
@@ -33,27 +33,21 @@ def main_kb():
 async def about_me(callback: types.CallbackQuery):
     await callback.answer()
     await callback.message.answer(text='''
-Меня зовут Сергей, я опытный программист Python с более чем двумя годами практического опыта.
-Мои навыки включают глубокое понимание языка Python, умение разрабатывать эффективный и масштабируемый код, опыт работы с базами данных, также использование различных фреймворков и библиотек. Готов внести свой вклад в проекты, где требуется эксперт в Python для достижения совместных целей и успеха команды. Работал с Django, Flask, FastAPI, создавая как веб-приложения, так и API. У меня есть опыт в автоматизации процессов с использованием Selenium и написании скриптов для обработки данных с NumPy.
-Также я знаком с базами данных (PostgreSQL, MySQL).
-Еще работаю с такими языками как: css, html и js.
-
-Если я подхожу для вашего проекта то нажмите на "Контакты" и свяжитесь со мной для обсуждения деталей сотрудничества.
+YOUR_TEXT
 ''')
 
 @dp.callback_query(F.data == 'portfolio')
 async def my_portfolio(callback: types.CallbackQuery):
     await callback.answer()
     await callback.message.answer(text='''
-Мой github - https://github.com/KILVARiys
+YOUR_TEXT
 ''')
 
 @dp.callback_query(F.data == 'contacts')
 async def my_contacts(callback: types.CallbackQuery):
     await callback.answer()
     await callback.message.answer(text='''
-Telegram - @killouha
-Номер телефона - +79965344133
+YOUR_TEXT
 ''')
 
 async def main():
